@@ -8,7 +8,7 @@ The goal of this project was to:
    * While push button is not pressed, use accelerometer data to categorize the accelerations the x and y axes are subjected to. Depending on the accelerations they are subjected to, the buzzer will produce a sound with a corresponding pitch. The higher the acceleration, the higher the frequency of the pitch. The z axis is not included because while the device is level, there is a constant acceleration of 1g due to gravity.
 
 How to do it?
-* Connecting the MPU 6050 to the Arduino was done by following the schematic seen below, however note that in my implementation AD0 was pulled to ground through a wire (even though it is internally pulled to ground) just to be safe:
+* Connecting the MPU 6050 to the Arduino was done by following the schematic seen below, however note that in my implementation AD0 was pulled to ground through a wire (even though it is internally pulled to ground) just to be safe and the interrupt pin was not used:
 ![Arduino MPU 6050 schematic](http://4.bp.blogspot.com/-Wh9klIhigzw/VQmwMGbMPpI/AAAAAAAAAq8/5_wTnPG5mAQ/s1600/arduino-mpu-6050_bb.png)
 
 * Connecting the passive buzzer to the Arduino was done as in the schematic seen below:
