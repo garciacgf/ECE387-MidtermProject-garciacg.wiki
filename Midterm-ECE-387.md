@@ -18,14 +18,13 @@ How to do it?
 ![RGB LED schematic](https://cdn.sparkfun.com/assets/learn_tutorials/3/1/0/Arduino_circuit_02_01.png)
 
 * Connecting Push Button to Arduino was done as follows:
-![Push Button Schematic](https://www.arduino.cc/en/uploads/Tutorial/KeyboardMessage3_bb.png)
+![Push Button schematic](https://4c3q4z2euxqn29mk0e34ayce-wpengine.netdna-ssl.com/wp-content/uploads/2014/01/13-Debounce-Resized.jpg)
 
 I used the [register map](https://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Register-Map1.pdf) and the [data sheet](https://store.invensense.com/datasheets/invensense/MPU-6050_DataSheet_V3%204.pdf) a lot for this project.
 The base code of each aspect of the project can be found in the ---------.
 Many thanks to GitHub user VRomanov89 for his code on how to read raw data from MPU 6050. I did not want to use the I2Cdev library or the MPU6050 library because I wanted to understand how to intereact with the registers at a lower level and how the accelerometer conveyed data. VRomanov89's code made it clear how the chip communicated as well as how to actually communicate with it. Therefore, the only library I used was the Wire.h library.
 Many thanks as well to HowToMechatronics.com for their explanation and sample code on how to use an [RGB LED light](https://howtomechatronics.com/tutorials/arduino/how-to-use-a-rgb-led-with-arduino/).
-Passive buzzers are harder to use than active buzzers, however they provide control over pitch using, in my project's case, the tone function. Credit goes to MyBGSU for the [tutorial and sample code](https://bgsu.instructure.com/courses/1157282/pages/tutorial-passive-buzzer)
-
+Passive buzzers are harder to use than active buzzers, however they provide control over pitch using, in my project's case, the tone function. Credit goes to MyBGSU for the [tutorial and sample code](https://bgsu.instructure.com/courses/1157282/pages/tutorial-passive-buzzer). Also, I used the sample code from ProgrammingElectronics.com to [use the push button](https://programmingelectronics.com/tutorial-17-using-a-button-old-version/)
 These sources were all accessed for the first time on March 5th.
 
 
